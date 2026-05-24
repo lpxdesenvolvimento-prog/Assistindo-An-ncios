@@ -1,14 +1,25 @@
-# 📱 Família Connect
+📱 COMO TESTAR:
 
-App para compartilhar momentos em família.
+    Salve o código como ganhe_dinheiro.html
 
-## 🔗 Link do App
-https://lpxdesenvolvimento-prog.github.io/familia-app/
+    Abra no navegador (Chrome no celular)
 
-## 🔐 Senhas
-- Pai: pai123
-- Mãe: mae123
+    Login: teste@email.com / 123456
 
-## 📲 Instalar no Celular
-1. Abra o link no Chrome
-2. Clique em "Adicionar à tela inicial"
+    Clique em "Assistir Anúncio"
+
+    Aguarde 5 segundos e veja o saldo aumentar
+
+    Vá em Perfil e solicite saque via PIX
+
+💡 PRÓXIMOS PASSOS PARA VOCÊ:
+
+    Publicar como PWA (Progressive Web App) na Play Store
+
+    Integrar anúncios reais (Google AdMob)
+
+    Integrar PIX real (API do Banco do Brasil ou Mercado Pago)
+
+    Adicionar mais formas de ganhar (convite de amigos, tarefas diárias)
+
+Agora você tem um app funcional para ganhar dinheiro com anúncios! 🚀💰
